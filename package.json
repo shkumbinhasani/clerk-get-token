@@ -2,6 +2,13 @@
   "name": "clerk-get-token",
   "version": "1.0.12",
   "description": "Universal getToken utility for Clerk authentication",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shkumbinhasani/clerk-get-token.git"
+  },
+  "keywords": ["clerk", "nextjs", "authentication", "token", "jwt"],
+  "author": "Shkumbin Hasani",
+  "license": "MIT",
   "type": "module",
   "main": "./dist/getToken.server.js",
   "types": "./dist/getToken.client.d.ts",
